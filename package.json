@@ -1,0 +1,42 @@
+{
+  "name": "ttb-oiml-proof-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript library & CLI for spirits hydrometer proof temperature correction (US TTB Table 1 @ 60°F & OIML R 22 @ 20°C), Volume Correction Factor (VCF), Proof Gallons, LPA, and contraction-corrected dilution water.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "proof-calc": "./bin/proof-calc.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ttb",
+    "oiml-r22",
+    "proof",
+    "hydrometer",
+    "distillery",
+    "alcoholometry",
+    "proof-gallons",
+    "abv",
+    "spirits",
+    "dilution",
+    "volumetric-contraction",
+    "whiskey",
+    "bourbon"
+  ],
+  "author": "Your Distillery <info@yourdistillery.com> (https://www.yourdistillery.com)",
+  "homepage": "https://www.yourdistillery.com/proof-temperature-correction-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourdestiller/ttb-oiml-proof-calc.git"
+  },
+  "bugs": "https://github.com/yourdestiller/ttb-oiml-proof-calc/issues",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
